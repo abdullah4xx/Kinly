@@ -1,3 +1,5 @@
+**English** · [العربية](README.ar.md)
+
 # Kinly
 
 A private chat app for the family. It works over the local network (Wi-Fi or a
